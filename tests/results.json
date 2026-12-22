@@ -1,0 +1,182 @@
+{
+  "passed": 20,
+  "total": 20,
+  "tests": [
+    {
+      "name": "control_1",
+      "passed": true,
+      "result": {
+        "ip_value": "Стоимость ИС: 278622.83",
+        "royalty_rate": "Ставка роялти: 15.0%",
+        "valuation_period": "Период оценки: 5 лет",
+        "npv": "Чистая приведенная стоимость: 398032.61"
+      }
+    },
+    {
+      "name": "control_2",
+      "passed": true,
+      "result": {
+        "ip_value": "Стоимость ИС: 175714.99",
+        "royalty_rate": "Ставка роялти: 12.0%",
+        "valuation_period": "Период оценки: 7 лет",
+        "npv": "Чистая приведенная стоимость: 234286.65"
+      }
+    },
+    {
+      "name": "zero_revenue",
+      "passed": true,
+      "result": {
+        "ip_value": "Стоимость ИС: 0.00",
+        "royalty_rate": "Ставка роялти: 15.0%",
+        "valuation_period": "Период оценки: 5 лет",
+        "npv": "Чистая приведенная стоимость: 0.00"
+      }
+    },
+    {
+      "name": "max_revenue",
+      "passed": true,
+      "result": {
+        "ip_value": "Стоимость ИС: 278622827551.52",
+        "royalty_rate": "Ставка роялти: 15.0%",
+        "valuation_period": "Период оценки: 5 лет",
+        "npv": "Чистая приведенная стоимость: 398032610787.89"
+      }
+    },
+    {
+      "name": "min_years",
+      "passed": true,
+      "result": {
+        "ip_value": "Стоимость ИС: 66818.18",
+        "royalty_rate": "Ставка роялти: 15.0%",
+        "valuation_period": "Период оценки: 1 лет",
+        "npv": "Чистая приведенная стоимость: 95454.55"
+      }
+    },
+    {
+      "name": "max_years",
+      "passed": true,
+      "result": {
+        "ip_value": "Стоимость ИС: 728738.86",
+        "royalty_rate": "Ставка роялти: 15.0%",
+        "valuation_period": "Период оценки: 50 лет",
+        "npv": "Чистая приведенная стоимость: 1041055.52"
+      }
+    },
+    {
+      "name": "min_royalty",
+      "passed": true,
+      "result": {
+        "ip_value": "Стоимость ИС: 18574.86",
+        "royalty_rate": "Ставка роялти: 1.0%",
+        "valuation_period": "Период оценки: 5 лет",
+        "npv": "Чистая приведенная стоимость: 26535.51"
+      }
+    },
+    {
+      "name": "max_royalty",
+      "passed": true,
+      "result": {
+        "ip_value": "Стоимость ИС: 928742.76",
+        "royalty_rate": "Ставка роялти: 50.0%",
+        "valuation_period": "Период оценки: 5 лет",
+        "npv": "Чистая приведенная стоимость: 1326775.37"
+      }
+    },
+    {
+      "name": "min_discount",
+      "passed": true,
+      "result": {
+        "ip_value": "Стоимость ИС: 356727.20",
+        "royalty_rate": "Ставка роялти: 15.0%",
+        "valuation_period": "Период оценки: 5 лет",
+        "npv": "Чистая приведенная стоимость: 509610.28"
+      }
+    },
+    {
+      "name": "max_discount",
+      "passed": true,
+      "result": {
+        "ip_value": "Стоимость ИС: 71203.12",
+        "royalty_rate": "Ставка роялти: 15.0%",
+        "valuation_period": "Период оценки: 5 лет",
+        "npv": "Чистая приведенная стоимость: 101718.75"
+      }
+    },
+    {
+      "name": "min_risk",
+      "passed": true,
+      "result": {
+        "ip_value": "Стоимость ИС: 460580.59",
+        "royalty_rate": "Ставка роялти: 15.0%",
+        "valuation_period": "Период оценки: 5 лет",
+        "npv": "Чистая приведенная стоимость: 511756.21"
+      }
+    },
+    {
+      "name": "max_risk",
+      "passed": true,
+      "result": {
+        "ip_value": "Стоимость ИС: 0.00",
+        "royalty_rate": "Ставка роялти: 15.0%",
+        "valuation_period": "Период оценки: 5 лет",
+        "npv": "Чистая приведенная стоимость: 0.00"
+      }
+    },
+    {
+      "name": "negative_revenue",
+      "passed": true,
+      "result": {
+        "error": "additional_revenue must be in [0, 1e12]"
+      }
+    },
+    {
+      "name": "fractional_years",
+      "passed": true,
+      "result": {
+        "error": "useful_life must be an integer in [1, 50]"
+      }
+    },
+    {
+      "name": "invalid_royalty",
+      "passed": true,
+      "result": {
+        "error": "royalty_rate must be in [0.01, 0.5]"
+      }
+    },
+    {
+      "name": "invalid_discount",
+      "passed": true,
+      "result": {
+        "error": "discount_rate must be in [0.01, 1]"
+      }
+    },
+    {
+      "name": "invalid_risk",
+      "passed": true,
+      "result": {
+        "error": "risk_factor must be in [0.1, 1]"
+      }
+    },
+    {
+      "name": "missing_field",
+      "passed": true,
+      "result": {
+        "error": "missing field: risk_factor"
+      }
+    },
+    {
+      "name": "string_number",
+      "passed": true,
+      "result": {
+        "error": "royalty_rate must be a number"
+      }
+    },
+    {
+      "name": "malformed_json",
+      "passed": true,
+      "result": {
+        "error": "comma required"
+      }
+    }
+  ]
+}
